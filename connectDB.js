@@ -1,10 +1,8 @@
+// project-root/connectDB.js
 import mysql from "mysql2/promise";
 
 let pool;
 
-/**
- * Create or reuse a MySQL connection pool
- */
 export async function connectDB() {
   if (!pool) {
     pool = mysql.createPool({
